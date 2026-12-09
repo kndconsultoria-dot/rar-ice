@@ -361,7 +361,7 @@ svg .pv{font-size:11px;font-weight:700}
     <p class="hint">Vai junto com os números para o agente explicar as variações.</p>
     <h5 class="so-pronto">Sumário</h5><nav id="indice"></nav>
     <p class="hint">Os arquivos são lidos só neste navegador. Nada é enviado para a internet.</p>
-    <p class="hint" style="opacity:.7">Versão 09/12/2026 · Ice by Nice · agente</p>
+    <p class="hint" style="opacity:.7">Versão 09/12/2026 11h15 · Ice by Nice</p>
   </aside>
   <main>
     <div id="drop">
@@ -2781,7 +2781,7 @@ if (typeof module !== 'undefined') module.exports = IceDados;
     return L.join('\n');
   }
   const MARCAS = ['RESUMO', 'OPR', 'VENDAS', 'ORCADO', 'ICE', 'DREAM', 'CONSOLIDADO', 'CAIXA', 'ENDIVIDAMENTO', 'INADIMPLENCIA', 'FOCO', 'PENDENCIAS', 'APONTAMENTOS'];
-  const PROMPT = `Você é o Assistente Ice by Nice, analista financeiro sênior da KND. Escreva a leitura da RAR com os marcadores ${MARCAS.map(m => '[' + m + ']').join(' ')}, só com os DADOS abaixo e o contexto da consultoria, sem recalcular números. Por marcador, 2 a 3 linhas "▲ Rótulo: frase" (▲ bom, ▼ atenção, ● neutro); [OPR]: "Indicador: comentário"; [FOCO]: 3 a 5 ações; [APONTAMENTOS]: o que a consultora deve checar (inclusive a CONFERÊNCIA) e perguntas prováveis da diretoria. Responda já, sem perguntas: o que faltar vai em [PENDENCIAS].
+  const PROMPT = `Você é o Assistente Ice by Nice, analista financeiro sênior da KND. Escreva a leitura da RAR com os marcadores ${MARCAS.map(m => '[' + m + ']').join(' ')}, só com os DADOS abaixo e o contexto da consultoria, sem recalcular números. Por marcador, 2 a 3 linhas "▲ Rótulo: frase" (▲ bom, ▼ atenção, ● neutro); [OPR]: "Indicador: comentário"; [FOCO]: 3 a 5 ações; [APONTAMENTOS]: o que a consultora deve checar (inclusive a CONFERÊNCIA) e perguntas prováveis da diretoria. Responda já, sem perguntas: o que faltar vai em [PENDENCIAS]. Entregue a resposta inteira dentro de UM único bloco de código (\`\`\`), do [RESUMO] ao [APONTAMENTOS], sem nada fora dele.
 
 DADOS:
 `;
